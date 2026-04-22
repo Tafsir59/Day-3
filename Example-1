@@ -1,0 +1,14 @@
+class Student {
+    String name;
+    Student(String studentName) {
+        name = studentName;
+        System.out.println("Constructor called! Creating record for: " + name);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Student s1 = new Student("Alice");
+        Student s2 = new Student("Bob");
+    }
+}
